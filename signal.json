@@ -1,6 +1,32 @@
 {
-  "generated_at_utc": "2026-11-30T20:10:45Z",
-  "reason": "No complete executable report succeeded; 2026-11-29: Signal for 2026-11-29 is stale; use --allow-historical to write an archive without replacing the live signal | 2026-11-28: Signal for 2026-11-28 is stale; use --allow-historical to write an archive without replacing the live signal | 2026-11-27: Signal for 2026-11-27 is stale; use --allow-historical to write an archive without replacing the live signal",
+  "avol": {
+    "AUD": -0.049642654111480056,
+    "CAD": -0.20063173220276198,
+    "EUR": 0.04998743886987711,
+    "GBP": -0.3826992609740181,
+    "JPY": 0.2117502379902625,
+    "NZD": -0.15575368470074835
+  },
+  "excluded_currencies": [
+    "CHF"
+  ],
+  "execute_at_london": "2026-12-02T16:00:00",
+  "execute_at_utc": "2026-12-02T16:00:00Z",
+  "generated_at_utc": "2026-12-02T04:20:48Z",
+  "lookback": 21,
+  "report_date": "2026-12-01",
   "schema_version": 1,
-  "status": "blocked"
+  "signal_id": "fxov-e0a0150741b8caeac2900a5678f47258791e03a027fdf5cc1104195e5ae42017",
+  "signals": {
+    "AUD": 0,
+    "CAD": 1,
+    "EUR": -1,
+    "GBP": 1,
+    "JPY": -1,
+    "NZD": 0
+  },
+  "source": {
+    "file": "CFTC_CUMULATIVE_FOREX_2026_12_01.zip",
+    "sha256": "a62ecd637b7b007d36f9f67aa68668df05aebc84d950ccfb4f3b09412d7d4d92"
+  }
 }
