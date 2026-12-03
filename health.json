@@ -1,8 +1,8 @@
 {
-  "execute_at_utc": "2026-12-02T16:00:00Z",
-  "generated_at_utc": "2026-12-02T04:20:48Z",
-  "report_date": "2026-12-01",
+  "execute_at_utc": "2026-12-03T16:00:00Z",
+  "generated_at_utc": "2026-12-03T08:57:43Z",
+  "report_date": "2026-12-02",
   "service": "fx-option-volume-ea",
-  "signal_id": "fxov-e0a0150741b8caeac2900a5678f47258791e03a027fdf5cc1104195e5ae42017",
+  "signal_id": "fxov-67d530dad47d1462cb9b71e7e09a125d1e826b6da65b5d149ef1a7ad37510f0a",
   "status": "ok"
 }

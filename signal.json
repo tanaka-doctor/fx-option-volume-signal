@@ -1,32 +1,32 @@
 {
   "avol": {
-    "AUD": -0.049642654111480056,
-    "CAD": -0.20063173220276198,
-    "EUR": 0.04998743886987711,
-    "GBP": -0.3826992609740181,
-    "JPY": 0.2117502379902625,
-    "NZD": -0.15575368470074835
+    "AUD": -0.5813911100342715,
+    "CAD": -0.4910760898926867,
+    "EUR": 0.1140994039989991,
+    "GBP": -0.08733397584912339,
+    "JPY": 0.650422141561549,
+    "NZD": -0.9021810892865645
   },
   "excluded_currencies": [
     "CHF"
   ],
-  "execute_at_london": "2026-12-02T16:00:00",
-  "execute_at_utc": "2026-12-02T16:00:00Z",
-  "generated_at_utc": "2026-12-02T04:20:48Z",
+  "execute_at_london": "2026-12-03T16:00:00",
+  "execute_at_utc": "2026-12-03T16:00:00Z",
+  "generated_at_utc": "2026-12-03T08:57:43Z",
   "lookback": 21,
-  "report_date": "2026-12-01",
+  "report_date": "2026-12-02",
   "schema_version": 1,
-  "signal_id": "fxov-e0a0150741b8caeac2900a5678f47258791e03a027fdf5cc1104195e5ae42017",
+  "signal_id": "fxov-67d530dad47d1462cb9b71e7e09a125d1e826b6da65b5d149ef1a7ad37510f0a",
   "signals": {
-    "AUD": 0,
-    "CAD": 1,
+    "AUD": 1,
+    "CAD": 0,
     "EUR": -1,
-    "GBP": 1,
+    "GBP": 0,
     "JPY": -1,
-    "NZD": 0
+    "NZD": 1
   },
   "source": {
-    "file": "CFTC_CUMULATIVE_FOREX_2026_12_01.zip",
-    "sha256": "a62ecd637b7b007d36f9f67aa68668df05aebc84d950ccfb4f3b09412d7d4d92"
+    "file": "CFTC_CUMULATIVE_FOREX_2026_12_02.zip",
+    "sha256": "49733831d0e114b418fb2d3608a069b4ba2a0588a1d5b0c16065f9397f556c15"
   }
 }
