@@ -1,32 +1,6 @@
 {
-  "avol": {
-    "AUD": -0.36979097294835483,
-    "CAD": -0.01905385683006955,
-    "EUR": 0.385570922509082,
-    "GBP": -0.6558366451933217,
-    "JPY": 0.13299445508463847,
-    "NZD": 0.13576247970927824
-  },
-  "excluded_currencies": [
-    "CHF"
-  ],
-  "execute_at_london": "2026-12-04T16:00:00",
-  "execute_at_utc": "2026-12-04T16:00:00Z",
-  "generated_at_utc": "2026-12-04T07:50:47Z",
-  "lookback": 21,
-  "report_date": "2026-12-03",
+  "generated_at_utc": "2026-12-04T20:43:38Z",
+  "reason": "No complete executable report succeeded; 2026-12-03: Signal for 2026-12-03 is stale; use --allow-historical to write an archive without replacing the live signal",
   "schema_version": 1,
-  "signal_id": "fxov-4da4dd51b9465a134eb088af533df814812f0d8df17432947df1e42b2d0b4b65",
-  "signals": {
-    "AUD": 1,
-    "CAD": 0,
-    "EUR": -1,
-    "GBP": 1,
-    "JPY": 0,
-    "NZD": -1
-  },
-  "source": {
-    "file": "CFTC_CUMULATIVE_FOREX_2026_12_03.zip",
-    "sha256": "f63448ab700d98b13a7ecaaf989617fc400217b1a6d895105edac962b063dba2"
-  }
+  "status": "blocked"
 }
