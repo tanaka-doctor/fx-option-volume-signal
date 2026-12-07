@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-04T20:43:38Z",
-  "reason": "No complete executable report succeeded; 2026-12-03: Signal for 2026-12-03 is stale; use --allow-historical to write an archive without replacing the live signal",
+  "generated_at_utc": "2026-12-07T20:43:20Z",
+  "reason": "No complete executable report succeeded; 2026-12-06: Signal for 2026-12-06 is stale; use --allow-historical to write an archive without replacing the live signal | 2026-12-05: Signal for 2026-12-05 is stale; use --allow-historical to write an archive without replacing the live signal | 2026-12-04: Signal for 2026-12-04 is stale; use --allow-historical to write an archive without replacing the live signal",
   "schema_version": 1,
   "status": "blocked"
 }
